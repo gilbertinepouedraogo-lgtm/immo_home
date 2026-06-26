@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /immo_home/
+
+RewriteCond %{REQUEST_URI} !^/immo_home/public/
+RewriteRule ^(.*)$ public/$1 [L]
